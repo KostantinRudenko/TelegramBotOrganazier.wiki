@@ -1,1 +1,0 @@
-HOW TO is a special page, which is describes helpful information about bot usage.
