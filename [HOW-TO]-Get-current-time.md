@@ -1,4 +1,4 @@
-## Describtion
+## Description
 This page describes how to get current time via the bot.
 ## Instruction
 At first user needs to run the bot by sending _/start_ command.
