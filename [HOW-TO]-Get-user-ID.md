@@ -1,4 +1,4 @@
-## Describtion
+## Description
 This page describes how to get user id  via telegram.
 ## Instruction
 The lightest way to get id of somebody in Telegram is using the `@username_to_id_bot`.
