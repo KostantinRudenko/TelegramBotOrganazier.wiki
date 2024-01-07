@@ -1,4 +1,4 @@
-## Describtion
+## Description
 Thius page describes how to get temperature in one of the ukrainian cities with the bot.
 ## Steps
 At first user needs to run the bot by sending `/start` command.
