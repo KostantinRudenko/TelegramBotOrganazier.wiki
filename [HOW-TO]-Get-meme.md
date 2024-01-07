@@ -1,4 +1,4 @@
-## Describtion
+## Description
 
 This page describes how to get meme picture of video from the bot.
 
