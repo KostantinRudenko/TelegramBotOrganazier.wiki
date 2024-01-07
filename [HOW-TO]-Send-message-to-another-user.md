@@ -8,7 +8,7 @@ Second, user needs to click on the _Хочу отправить сообщени
 As user click on the button, bot sends the instruction to him.
 This is more detailed version of the instruction.
 
-Third, user needs to insert into the text field suck data as id and message.
+Third, user needs to insert into the text field such data as id and message.
 There is a wiki page about how to get user id.
 Message is the text which user wants to send to another one.
 
